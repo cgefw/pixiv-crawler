@@ -95,7 +95,7 @@ for kw in 鹿乃 初音ミク; do python3 pixiv_crawler.py "$kw" --pages 3; done
 
 ### 免责声明
 
-仅供个人学习使用。请遵守 Pixiv 使用条款，尊重画师版权，不要用于商业用途或大规模抓取，控制请求频率避免给服务器造成负担。
+代码采用 [MIT + No Claude (MITNC-1.0)](LICENSE) 许可，授权不涵盖 Pixiv 上的作品。请遵守 Pixiv 使用条款，尊重画师版权，未经授权请勿将作品用于商业用途。请勿大规模抓取，并控制请求频率。
 
 ---
 
@@ -187,4 +187,4 @@ Exit codes: `0` all done; `1` search error, stopped after repeated failures, or 
 
 ### Disclaimer
 
-For personal learning only. Respect Pixiv's Terms of Service and the artists' copyrights. Do not use commercially or for large-scale scraping; keep request rates modest to avoid burdening the servers.
+The [MIT + No Claude (MITNC-1.0)](LICENSE) license covers the code only. Respect Pixiv's Terms of Service and artists' copyrights. Do not use artwork commercially without permission. Avoid large-scale scraping and keep request rates modest.
